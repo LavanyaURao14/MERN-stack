@@ -1,0 +1,48 @@
+/* h1{
+    background-color: blue;
+}
+p{
+    color:red;
+}
+div{
+    font-family: sans-serif;
+    color: rgb(179, 34, 147);
+}
+#heading{
+    text-align: center;
+    color: blueviolet;
+}
+#para{
+    text-align: center;
+    font-size: medium;
+    font-family: 'Times New Roman';
+}
+*{
+   
+    background-color: burlywood;
+}
+.span{
+    color: chocolate;
+    font-size: 40px;
+}
+p,h1,h2{ 
+    text-align: center;
+} */
+/* div>p{
+    color: rgb(137, 30, 158);
+    text-align: center;
+}
+div p{
+    color: aqua;
+    font-size: 15px;
+} */
+ /* div+p{
+    color: blue;
+ } */
+/* div ~ p{
+    color: blue;
+} */
+ a:hover{
+    background-color: violet;
+    color:yellow;
+ }
